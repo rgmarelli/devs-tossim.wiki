@@ -8,7 +8,7 @@ Finally, it should be noted, that the DEVS framework is a generic DEVS implement
 
 ## The history behind of DEVS-TOSSIM
 
-DEVS-TOSSIM software is the implementation of my degree thesis of system engineering at the [school of engineering of the University of Buenos Aires](http://www.fi.uba.ar/).
+DEVS-TOSSIM software is the implementation of my degree thesis in system engineering at the [school of engineering of the University of Buenos Aires](http://www.fi.uba.ar/).
 
 ## Documentation
 
